@@ -1,0 +1,7 @@
+:root {
+  --primary-color: #0077cc;
+  --accent-color: #ffcc00;
+  --font-family: 'Segoe UI', sans-serif;
+  --border-radius: 8px;
+  --box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}

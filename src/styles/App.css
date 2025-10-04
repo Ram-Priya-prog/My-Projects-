@@ -1,0 +1,141 @@
+/* Global Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  padding: 2rem;
+  background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+  color: #333;
+  margin: 0;
+}
+
+/* Grid layout for destinations */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+/* Card styling */
+.card {
+  background: #ffffff;
+  padding: 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  width: 250px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Buttons */
+button {
+  margin-top: 0.7rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #00bfa5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #009e8f;
+  transform: scale(1.05);
+}
+
+/* Search bar */
+input[type="text"] {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #cfd8dc;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input[type="text"]:focus {
+  border: 2px solid #00bfa5;
+}
+
+/* Filter panel */
+.filter-panel {
+  margin-bottom: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.filter-panel select {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #cfd8dc;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: border 0.3s;
+}
+
+.filter-panel select:focus {
+  border: 2px solid #00bfa5;
+}
+
+/* Wishlist/View button */
+.view-wishlist-btn {
+  padding: 0.6rem 1.2rem;
+  background-color: #ff7043;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.view-wishlist-btn:hover {
+  background-color: #f4511e;
+  transform: scale(1.05);
+}
+
+/* Optional popper / info box */
+.popper {
+  margin-top: 2rem;
+  background-color: #fff3e0;
+  padding: 1.2rem;
+  border: 1px solid #ffccbc;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 3rem;
+  text-align: center;
+  color: #ffffff;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+  letter-spacing: 1px;
+}
+/* Filter panel */
+.filter-panel label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff; /* Visible on gradient */
+  margin-right: 8px;
+}
+
+.filter-panel select {
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.15);
+}
